@@ -1,0 +1,26 @@
+.cal{
+    background-color: rgb(204, 238, 238);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    height: 90px;
+     gap: 4px;
+}
+.but{
+    background-color: rgb(231, 200, 159);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    height: 90px;
+}
+.res{
+ background-color: rgb(125, 225, 53);
+ padding: 20px;
+ height: 80px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+}
